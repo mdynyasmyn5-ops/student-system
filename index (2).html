@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>متوسط الطلبة المتعثرين</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="analyzer-box">
+    <h3>متوسط درجات الطلبة المتعثرين</h3>
+
+    <label>اسم الطالب:</label>
+    <input type="text" id="name" placeholder="مثال: أحمد">
+
+    <label>الدرجة الأولى:</label>
+    <input type="number" id="grade1" placeholder="مثال: 85">
+
+    <label>الدرجة الثانية:</label>
+    <input type="number" id="grade2" placeholder="مثال: 90">
+
+    <label>الدرجة الثالثة:</label>
+    <input type="number" id="grade3" placeholder="مثال: 75">
+
+    <label>الدرجة الرابعة:</label>
+    <input type="number" id="grade4" placeholder="مثال: 80">
+
+    <label>نسبة الحضور (%):</label>
+    <input type="number" id="attendance" placeholder="مثال: 80">
+
+    <button id="addBtn">إضافة طالب</button>
+
+    <ul id="studentsList"></ul>
+
+    <button id="calcBtn" class="calc">حساب متوسط المتعثرين</button>
+
+    <div id="reportBox" class="report"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
